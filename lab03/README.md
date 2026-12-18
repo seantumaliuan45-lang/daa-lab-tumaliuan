@@ -1,1 +1,1 @@
-
+This lab involves creating recursive functions and then analysing how many times they are called. Recurrence relations and the Master Theorem are also analysed using real examples. As mentioned in the lecture, part 4 of my analysis produced results where the number of balanced calls was precisely n log n. Ratios approached 2, and then 4. Surprisingly, the naive method of calculating Fibonacci numbers resulted in over 2.6 million function calls for n=30 compared to just 30 additions required by fib_loop.
